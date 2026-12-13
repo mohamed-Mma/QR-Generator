@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 260" role="img" aria-labelledby="t d">
+<title id="t">QR Generator animated banner</title><desc id="d">Neo-brutalist yellow and pink banner with animated QR code and bold project title.</desc>
+<rect x="12" y="12" width="1076" height="236" rx="4" fill="#f7ff00" stroke="#111" stroke-width="8"/>
+<path d="M32 222L250 22h-85L32 162z" fill="#ff4ecd" stroke="#111" stroke-width="5"/>
+<g transform="translate(805 42)">
+ <rect width="166" height="166" fill="#fff" stroke="#111" stroke-width="8"/>
+ <g fill="#111">
+  <path d="M12 12h48v48H12zM106 12h48v48h-48zM12 106h48v48H12z"/>
+  <path d="M74 12h12v12H74zM86 36h12v12H86zM74 60h12v12H74zM74 86h12v12H74zM98 74h12v12H98zM122 74h12v12h-12zM74 110h12v12H74zM98 122h12v12H98zM122 98h12v12h-12zM146 122h8v8h-8z"/>
+ </g>
+ <g fill="#f7ff00">
+  <path d="M23 23h26v26H23zM117 23h26v26h-26zM23 117h26v26H23z"/>
+ </g>
+ <rect x="5" y="5" width="156" height="8" fill="#ff4ecd">
+  <animate attributeName="y" values="5;153;5" dur="2.4s" repeatCount="indefinite"/>
+ </rect>
+</g>
+<text x="66" y="112" font-family="Arial,Helvetica,sans-serif" font-size="64" font-weight="900" letter-spacing="-2" fill="#111">QR GENERATOR</text>
+<text x="70" y="158" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="800" fill="#111">SCAN IT. MAKE IT. OWN IT.</text>
+<rect x="66" y="181" width="500" height="9" fill="#111"/>
+<circle cx="600" cy="186" r="12" fill="#ff4ecd" stroke="#111" stroke-width="4">
+ <animate attributeName="cx" values="600;740;600" dur="1.8s" repeatCount="indefinite"/>
+</circle>
+</svg>

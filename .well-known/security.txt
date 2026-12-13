@@ -1,0 +1,5 @@
+Contact: https://github.com/mohamed-Mma/QR-Generator/security/advisories/new
+Canonical: https://mohamed-mma.github.io/QR-Generator/.well-known/security.txt
+Policy: https://github.com/mohamed-Mma/QR-Generator/blob/main/SECURITY.md
+Preferred-Languages: en
+Expires: 2027-07-11T00:00:00.000Z

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="QR Generator icon">
+  <rect x="2" y="2" width="60" height="60" rx="8" fill="#f7ff00" stroke="#111" stroke-width="4"/>
+  <g fill="none" stroke="#111" stroke-width="5" stroke-linejoin="round">
+    <path d="M10 10h18v18H10zM36 10h18v18H36zM10 36h18v18H10z"/>
+  </g>
+  <g fill="#ff4ecd">
+    <path d="M37 37h7v7h-7zM47 37h7v17h-7zM37 47h7v7h-7z"/>
+  </g>
+  <path d="M33 32L56 9" stroke="#111" stroke-width="3" stroke-linecap="round" stroke-dasharray="4 5">
+    <animate attributeName="stroke-dashoffset" values="0;18" dur="1.2s" repeatCount="indefinite"/>
+  </path>
+</svg>

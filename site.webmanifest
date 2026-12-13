@@ -1,0 +1,17 @@
+{
+  "name": "QR Generator",
+  "short_name": "QR Generator",
+  "description": "Free, open-source QR code generation in your browser.",
+  "start_url": "/QR-Generator/",
+  "display": "standalone",
+  "background_color": "#fffdf4",
+  "theme_color": "#f7ff00",
+  "icons": [
+    {
+      "src": "/assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
